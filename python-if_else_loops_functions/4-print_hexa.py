@@ -17,7 +17,7 @@ for i in range (99):
     else:
         son = son
     if ilk != 0:
-        print("{} = 0x{}{}".format(i,ilk,son))
+        hex_hisse = "{}{}".format(ilk,son)
     else:
-        print("{} = 0x{}".format(i,son))
-
+        hex_hisse = "{}".format(son)
+    print("{} = 0x{}".format(i,hex_hisse))
