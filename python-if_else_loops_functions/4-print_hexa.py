@@ -16,5 +16,8 @@ for i in range (99):
         son = "f"
     else:
         son = son
-    print("{} = 0x{}{}".format(i,ilk,son))
-    
+    if ilk != 0:
+        print("{} = 0x{}{}".format(i,ilk,son))
+    else:
+        print("{} = 0x{}".format(i,son))
+
