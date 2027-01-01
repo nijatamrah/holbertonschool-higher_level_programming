@@ -1,2 +1,3 @@
-for i in range (97,123):
-    print("{}.{}".format(i,chr(i)))
+for i in range (0,10):
+    for k in range (0,10):
+        print(i,k)
