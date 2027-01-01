@@ -1,5 +1,5 @@
 #!/usr/bin/python3
-for i in range (99):
+for i in range(99):
     ilk = i // 16
     son = i % 16
     if son == 10:
@@ -17,7 +17,7 @@ for i in range (99):
     else:
         son = son
     if ilk != 0:
-        hex_hisse = "{}{}".format(ilk,son)
+        hex_hisse = "{}{}".format(ilk, son)
     else:
         hex_hisse = "{}".format(son)
-    print("{} = 0x{}".format(i,hex_hisse))
+    print("{} = 0x{}".format(i, hex_hisse))
